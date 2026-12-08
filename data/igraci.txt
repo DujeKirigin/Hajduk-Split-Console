@@ -1,0 +1,25 @@
+Lučić Ivan,55000
+Elez Josip,46000
+Ferro,40000
+Hrgović Šimun,34000
+Melnjak Dario,37500
+Mikanović Dino,36000
+Moufi Fahd,37000
+Uremović Filip,35500
+Šarlija Zvonimir,37500
+Benrahou Yassine,50000
+Kalik Anthony,48750
+Krovinović Filip,54000
+Lauš Tino Blaž,49000
+Odjidja-Ofoe Vadis,53500
+Pukštas Rokas,52500
+Sigur Niko,51000
+Žaper Mihael,51700
+Brajković Roko,57000
+Dajaku Leon,62000
+Dolček Ivan,59000
+Livaja Marko,84000
+Sahiti Emir,66700
+Trajkovski Aleksandar,60000
+Čuić Filip,58900
+Karoglan Mislav,42000
